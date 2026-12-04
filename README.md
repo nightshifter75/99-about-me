@@ -20,10 +20,11 @@
 - ⌨️ **Mega65 working since 2026-02-10**
 
 ## My Music Setup 🎸
-- **Makeev Foldable Custom 5 strings (Natural Wood) since 2026-08-30**
-- **Fender Classic Vibe Active 70s Jazz Bass 5 strings (Ocean Turquoise) since 2026-08-08**
-- **Fender FA-25N Alternative Series Classical Guitar (Natural Wood) since 2026-04-09**
-- **Cort GB35A Electric Bass 5 strings (Sunburst) since 2014-01-11**
+- **Makeev Foldable Custom 5 Strings Electric Bass (Natural Wood) since 2026-08-30**
+- **Squier Classic Vibe Active 70s Jazz Bass 5 Strings Electric Bass (Ocean Turquoise) since 2026-08-08**
+- **Squier Affinity Jazz Bass V 5 Strings Electric Bass (Sunburst) since 2026-11-20**
+- **Cort GB35A 5 Strings Electric Bass (Sunburst) since 2014-11-01**
+- **Fender FA-25N Alternative Series Classical Guitar (Natural Wood) since 2026-04+09**
 
 ## 📚 My Learning Journey
 - [ ] 📖 [Red Hat Enterprise Linux] - *In Progress*
