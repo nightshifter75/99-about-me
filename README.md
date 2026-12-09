@@ -20,11 +20,11 @@
 - ⌨️ **Mega65 working since 2026-02-10**
 
 ## My Music Setup 🎸
-- **[Makeev Easy Fold Bass Pro 5 (Natural Wood)](https://makeevguitars.com/catalog/195372251333-easy-fold-bass-pro-5)**
-- **[Squier Limited Edition Classic Vibe™ Active '70S Jazz Bass® (Candy Apple Red)](https://it.fender.com/products/limited-edtion-classic-vibe-active-70s-jazz-bass-candy-apple-red)**
-- **[Squier Classic Vibe Active '70s Jazz Bass 5 Strings Electric Bass (Ocean Turquoise)](https://it.fender.com/products/classic-vibe-active-70s-jazz-bass-v)**
-- **[Squier Affinity Jazz Bass V 5 Strings Electric Bass (Sunburst)](https://it.fender.com/products/affinity-series-jazz-bass-v)**
-- - **Cort GB35A 5 Strings Electric Bass (Sunburst) since 2014-11-01** 
+- **[Makeev Easy Fold Bass Pro 5 (Natural Wood)](https://makeevguitars.com/catalog/195372251333-easy-fold-bass-pro-5)** since 2026-08-30
+- **[Squier Limited Edition Classic Vibe™ Active '70S Jazz Bass® (Candy Apple Red)](https://it.fender.com/products/limited-edtion-classic-vibe-active-70s-jazz-bass-candy-apple-red)** since 2026-12-09
+- **[Squier Classic Vibe Active '70s Jazz Bass 5 Strings Electric Bass (Ocean Turquoise)](https://it.fender.com/products/classic-vibe-active-70s-jazz-bass-v)** since 2026-08-08
+- **[Squier Affinity Jazz Bass V 5 Strings Electric Bass (Sunburst)](https://it.fender.com/products/affinity-series-jazz-bass-v)** since 2026-11-20
+- **Cort GB35A 5 Strings Electric Bass (Sunburst) since 2014-11-01** 
 - **Fender FA-25N Alternative Series Classical Guitar (Natural Wood) since 2026-04-09**
 
 ## 📚 My Learning Journey
