@@ -24,7 +24,7 @@
 - 🖥️ **[MacStudio M5 Max](https://support.apple.com/it-it/128107)** working since 2026-09-22
 - 💻 **[MacBook Neo](https://distiphone.it/shop/apple-macbook-neo)** working since 2026-11-04
 - 💻 **[Dell 14 DC14250](https://www.dell.com/support/product-details/it-it/product/dell-dc14250-laptop/resources/manuals)** with RHEL Workstation working since 2026-06-17
-- 🖥️ **[Commodore64x PC](https://c-64.nl/commodore-64x/)** with RHEL Server working since 2025-10-28
+- 🖥️ **[Commodore64x PC]([https://c-64.nl/commodore-64x/](https://commodore.net/store/commodore-64x-pc/)** with RHEL Server working since 2025-10-28
 - 🎮 **[PS5 Pro](https://www.playstation.com/it-it/ps5/playstation-5-pro-console/)** working since 2024-11-07
 - ⌨️ **[Mega65](https://mega65.org/)** working since 2026-02-10
 
