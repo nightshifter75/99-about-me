@@ -22,7 +22,7 @@
 ## My Computer Setup 🤖
 - 🖥️ **[MacStudio M1 Max](https://support.apple.com/it-it/111900) since 2026-05-05**
 - 🖥️ **[MacStudio M5 Max](https://support.apple.com/it-it/128107) since 2026-09-22**
-- 💻 **[MacBook Neo](https://distiphone.it/shop/apple-macbook-neo) since 2026-11-04**
+- 💻 **[MacBook Neo](https://support.apple.com/it-it/126322) since 2026-11-04**
 - 💻 **[Dell 14 DC14250](https://www.dell.com/support/product-details/it-it/product/dell-dc14250-laptop/resources/manuals) with RHEL Workstation working since 2026-06-17**
 - 🖥️ **[Commodore64x PC](https://commodore.net/store/commodore-64x-pc/) with RHEL Server working since 2025-10-28**
 - 🎮 **[PS5 Pro](https://www.playstation.com/it-it/ps5/playstation-5-pro-console/) since 2024-11-07**
@@ -34,8 +34,6 @@
 - **[Squier Limited Edition Classic Vibe™ Active '70S Jazz Bass® (Candy Apple Red)](https://it.fender.com/products/limited-edtion-classic-vibe-active-70s-jazz-bass-candy-apple-red) since 2026-12-09**
 - **[Squier Classic Vibe Active '70s Jazz Bass 5 Strings Electric Bass (Ocean Turquoise)](https://it.fender.com/products/classic-vibe-active-70s-jazz-bass-v) since 2026-08-08**
 - **[Squier Affinity Jazz Bass V 5 Strings Electric Bass (Sunburst)](https://it.fender.com/products/affinity-series-jazz-bass-v) since 2026-11-20**
-- **Cort GB35A 5 Strings Electric Bass (Sunburst) since 2014-11-01** 
-- **Fender FA-25N Alternative Series Classical Guitar (Natural Wood) since 2026-04-09**
 
 *"Digital by choice, Musician by soul, Caffeine by necessity."*
 
