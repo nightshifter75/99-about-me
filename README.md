@@ -11,15 +11,6 @@
 - ☕ **Powered by Coffee** ☕ *(Day begins after the first espresso)*
 
 ## My Computer Setup 🤖
-- 🖥️ **MacStudio M1 Max working since 2026-05-05**
-- 🖥️ **MacStudio M5 Max working since 2026-09-22**
-- 💻 **MacBook Neo working since 2026-11-04**
-- 💻 **Dell 14 DC14250 with RHEL Workstation working since 2026-06-17**
-- 🖥️ **Commodore64x PC with RHEL Server working since 2025-10-28**
-- 🎮 **PS5 Pro working since 2024-11-07**
-- ⌨️ **Mega65 working since 2026-02-10**
-
-## My Computer Setup 🤖
 - 🖥️ **[MacStudio M1 Max](https://support.apple.com/it-it/111900) since 2026-05-05**
 - 🖥️ **[MacStudio M5 Max](https://support.apple.com/it-it/128107) since 2026-09-22**
 - 💻 **[MacBook Neo](https://support.apple.com/it-it/126322) since 2026-11-04**
